@@ -11,7 +11,7 @@ const FR = {
   "projects.p2title": "Stock Desk",
   "projects.p2": "Une application web bilingue pour commerces et bureaux : stock, fournisseurs et livraisons, avec alertes de réapprovisionnement et export CSV. Elle s'appuie sur mon expérience en achats.",
   "projects.p3title": "Invoice Desk",
-  "projects.p3": "Une application de bureau pour travailleurs autonomes et petites entreprises du Manitoba : factures bilingues avec TPS et TVP, conservées hors ligne et exportées en PDF.",
+  "projects.p3": "Une application de bureau pour travailleurs autonomes et petites entreprises du Manitoba : factures bilingues avec TPS et TVD, conservées hors ligne et exportées en PDF.",
   "exp.title": "Expérience",
   "exp.d0": "Mars 2024 – aujourd'hui", "exp.t0": "Développeuse de logiciels et d'applications mobiles (autonome)",
   "exp.d1": "Août 2022 – janv. 2024", "exp.t1": "Programmeuse d'applications mobiles · Fhamtouna Media, Mohammedia",
