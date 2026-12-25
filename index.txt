@@ -46,15 +46,15 @@
         <p class="links"><a href="https://github.com/hindbakal/settle-mb" data-i18n="projects.code">Code on GitHub</a></p>
       </article>
       <article class="card">
-        <p class="tag">Desktop · React · SQLite</p>
-        <h3 data-i18n="projects.p2title">Stock desk</h3>
-        <p data-i18n="projects.p2">A desktop app for small shops to track stock, suppliers and purchase orders, with CSV and PDF reports. Draws on my purchasing experience.</p>
-        <p class="links soon" data-i18n="projects.soon">In progress</p>
+        <p class="tag">Laravel · PHP · MySQL</p>
+        <h3 data-i18n="projects.p2title">Stock Desk</h3>
+        <p data-i18n="projects.p2">A bilingual web app for shops and offices to track stock, suppliers and deliveries, with reorder alerts and CSV export. Draws on my purchasing experience.</p>
+        <p class="links"><a href="https://github.com/hindbakal/stock-desk" data-i18n="projects.code">Code on GitHub</a></p>
       </article>
       <article class="card">
-        <p class="tag">Kotlin · Jetpack Compose · SwiftUI</p>
-        <h3 data-i18n="projects.p3title">Book a slot</h3>
-        <p data-i18n="projects.p3">A native appointment-booking app for a small business, built twice: Android with Jetpack Compose and iOS with SwiftUI.</p>
+        <p class="tag">Desktop · Electron · TypeScript · SQLite</p>
+        <h3 data-i18n="projects.p3title">Invoice Desk</h3>
+        <p data-i18n="projects.p3">A desktop app for freelancers and small businesses in Manitoba to create bilingual invoices with GST and PST, kept offline and exported to PDF.</p>
         <p class="links soon" data-i18n="projects.soon">In progress</p>
       </article>
     </div>
