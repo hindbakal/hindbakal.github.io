@@ -52,10 +52,10 @@
         <p class="links"><a href="https://github.com/hindbakal/stock-desk" data-i18n="projects.code">Code on GitHub</a></p>
       </article>
       <article class="card">
-        <p class="tag">Desktop · Electron · TypeScript · SQLite</p>
+        <p class="tag">Electron · React · TypeScript · SQLite</p>
         <h3 data-i18n="projects.p3title">Invoice Desk</h3>
         <p data-i18n="projects.p3">A desktop app for freelancers and small businesses in Manitoba to create bilingual invoices with GST and PST, kept offline and exported to PDF.</p>
-        <p class="links soon" data-i18n="projects.soon">In progress</p>
+        <p class="links"><a href="https://github.com/hindbakal/invoice-desk" data-i18n="projects.code">Code on GitHub</a></p>
       </article>
     </div>
   </section>
