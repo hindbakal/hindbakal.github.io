@@ -13,7 +13,7 @@ const FR = {
   "projects.p3title": "Invoice Desk",
   "projects.p3": "Une application de bureau pour travailleurs autonomes et petites entreprises du Manitoba : factures bilingues avec TPS et TVD, conservées hors ligne et exportées en PDF.",
   "exp.title": "Expérience",
-  "exp.d0": "Mars 2024 – aujourd'hui", "exp.t0": "Développeuse de logiciels et d'applications mobiles (autonome)",
+  "exp.d0": "Mars 2024 – aujourd'hui", "exp.t0": "Préparation à l'immigration et perfectionnement professionnel",
   "exp.d1": "Août 2022 – janv. 2024", "exp.t1": "Programmeuse d'applications mobiles · Fhamtouna Media, Mohammedia",
   "exp.b1": "Amélioration de la stabilité des applications de 15 % grâce à un débogage ciblé. Mise en place de tests automatisés et participation aux choix d'architecture.",
   "exp.d2": "Janv. 2015 – mars 2021", "exp.t2": "Technicienne informatique et développeuse web · Rawaat Elemran General Contracting, Abu Dhabi",
